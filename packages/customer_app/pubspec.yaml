@@ -1,0 +1,70 @@
+name: customer_app
+description: Customer app for ride sharing platform
+version: 1.0.0+1
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Core Package
+  core:
+    path: ../core/core
+  
+  # UI
+  cupertino_icons: ^1.0.6
+  flutter_svg: ^2.0.9
+  lottie: ^2.7.0
+  
+  # State Management
+  flutter_bloc: ^8.1.3
+  
+  # Navigation
+  go_router: ^12.1.3
+  
+  # Maps
+  google_maps_flutter: ^2.5.0
+  flutter_google_places_sdk: ^0.4.0
+  
+  # Location
+  geolocator: ^10.1.0
+  geocoding: ^2.1.1
+  
+  # Permissions
+  permission_handler: ^11.1.0
+  
+  # Utilities
+  get_it: ^7.6.4
+  logger: ^2.0.2
+  firebase_core: ^3.10.1
+  firebase_auth: ^5.14.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+  #   - assets/images/
+  #   - assets/icons/
+    - assets/animations/
+  
+  # fonts:
+  #   - family: Cairo
+  #     fonts:
+  #       - asset: assets/fonts/Cairo-Regular.ttf
+  #       - asset: assets/fonts/Cairo-Bold.ttf
+  #         weight: 700
+  #       - asset: assets/fonts/Cairo-SemiBold.ttf
+  #         weight: 600
+dependency_overrides:
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
+  firebase_storage: ^12.3.2
+  firebase_messaging: ^15.1.3
